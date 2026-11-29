@@ -1,0 +1,21 @@
+id	loai	dau_vao	dap_an
+001	so	Lớp có 35 học sinh.	Lớp có ba mươi lăm học sinh.
+002	so	Năm 2026 là năm thứ hai của kế hoạch.	Năm hai nghìn không trăm hai mươi sáu là năm thứ hai của kế hoạch.
+018	ngay_thang	Hội nghị diễn ra ngày 15/11/2026.	Hội nghị diễn ra ngày mười lăm tháng mười một năm hai nghìn không trăm hai mươi sáu.
+019	ngay_thang	Sinh ngày 01/01/2005.	Sinh ngày một tháng một năm hai nghìn không trăm lẻ năm.
+034	gio	Họp lúc 8:30 sáng.	Họp lúc tám giờ ba mươi phút sáng.
+035	gio	Tàu chạy lúc 14:05.	Tàu chạy lúc mười bốn giờ năm phút.
+048	phan_tram	Tăng 5% so với năm trước.	Tăng năm phần trăm so với năm trước.
+049	phan_tram	Lãi suất 6,5%.	Lãi suất sáu phẩy năm phần trăm.
+062	thap_phan	Chiều cao 1,75 mét.	Chiều cao một phẩy bảy mươi lăm mét.
+063	thap_phan	Số pi xấp xỉ 3,14.	Số pi xấp xỉ ba phẩy mười bốn.
+076	don_vi	Quãng đường 5km.	Quãng đường năm ki lô mét.
+077	don_vi	Tốc độ 60km/h.	Tốc độ sáu mươi ki lô mét trên giờ.
+092	tien_te	Vé xe buýt 7.000đ.	Vé xe buýt bảy nghìn đồng.
+093	tien_te	Giá 150.000 VNĐ.	Giá một trăm năm mươi nghìn Việt Nam đồng.
+108	so_dien_thoai	Gọi 0912345678 để đặt hàng.	Gọi không chín một hai ba bốn năm sáu bảy tám để đặt hàng.
+109	so_dien_thoai	Hotline 1900 6789.	Hotline một chín không không sáu bảy tám chín.
+120	khoang_so	Mỗi lớp 30-35 học sinh.	Mỗi lớp ba mươi đến ba mươi lăm học sinh.
+121	khoang_so	Giai đoạn 2021-2025.	Giai đoạn hai nghìn không trăm hai mươi mốt đến hai nghìn không trăm hai mươi lăm.
+134	la_ma_thu_tu	Thế kỷ XXI là thế kỷ số.	Thế kỷ hai mươi mốt là thế kỷ số.
+135	la_ma_thu_tu	Đại hội XIII của Đảng.	Đại hội mười ba của Đảng.

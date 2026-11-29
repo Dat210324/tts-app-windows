@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinh giọng đọc</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1F2A44;--paper:#EEF2F6;--card:#FFFFFF;--line:#C9D3DF;--accent:#2B5FD9;--muted:#5B6678;--err:#B42318}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:48px 20px}
+  h1{font-size:2.4rem;line-height:1.1;margin:0 0 8px;font-weight:700;letter-spacing:-.02em}
+  p.lead{color:var(--muted);margin:0 0 32px}
+  textarea{width:100%;min-height:200px;padding:16px;border:1.5px solid var(--line);border-radius:10px;font:inherit;resize:vertical;background:var(--card);color:var(--ink)}
+  textarea:focus,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .count{text-align:right;color:var(--muted);font-size:.85rem;margin-top:4px}
+  .row{display:flex;flex-wrap:wrap;gap:24px;margin:24px 0}
+  fieldset{border:0;padding:0;margin:0}
+  legend{font-weight:500;margin-bottom:8px}
+  .seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden}
+  .seg button{border:0;background:transparent;color:var(--ink);padding:8px 18px;font:inherit;cursor:pointer}
+  .seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+  label.rate{display:flex;flex-direction:column;gap:8px;font-weight:500}
+  .go{width:100%;padding:16px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:700 1.05rem "Be Vietnam Pro",sans-serif;cursor:pointer}
+  .go:disabled{opacity:.6;cursor:wait}
+  .result{margin-top:24px;padding:20px;background:var(--card);border-radius:10px;border:1.5px solid var(--line)}
+  .result audio{width:100%}
+  .result a{display:inline-block;margin-top:12px;color:var(--accent);font-weight:500}
+  .error{color:var(--err);margin-top:16px}
+  .opts{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:0 0 24px}
+  .opts label{display:flex;align-items:center;gap:8px;font-weight:500;cursor:pointer}
+  .opts input{width:18px;height:18px;accent-color:var(--accent)}
+  .ghost{padding:8px 16px;border:1.5px solid var(--accent);border-radius:999px;background:transparent;color:var(--accent);font:500 .95rem "Be Vietnam Pro",sans-serif;cursor:pointer}
+  .norm{margin:0 0 24px;padding:16px 20px;background:var(--card);border-radius:10px;border:1.5px solid var(--line)}
+  .norm p{margin:0 0 12px}
+  .norm table{width:100%;border-collapse:collapse;font-size:.9rem}
+  .norm th,.norm td{text-align:left;padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}
+  .norm th{color:var(--muted);font-weight:500;border-top:0}
+  .tag{display:inline-block;padding:1px 8px;border-radius:999px;background:#E6EDFB;color:var(--accent);font-size:.8rem;font-weight:500}
+  .stats{margin-top:12px;color:var(--muted);font-size:.9rem}
+  [hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+  <h1>Sinh giọng đọc</h1>
+  <p class="lead">Nhập văn bản tiếng Việt, tiếng Anh hoặc tiếng Trung, chọn giọng rồi tải file MP3 về máy.</p>
+
+  <textarea id="text" maxlength="5000" placeholder="Nhập văn bản cần đọc…"></textarea>
+  <div class="count"><span id="count">0</span> / 5000 ký tự</div>
+
+  <div class="row">
+    <fieldset>
+      <legend>Ngôn ngữ</legend>
+      <div class="seg" data-group="language">
+        <button type="button" data-value="vi" aria-pressed="true">Tiếng Việt</button>
+        <button type="button" data-value="en" aria-pressed="false">English</button>
+        <button type="button" data-value="zh" aria-pressed="false">中文</button>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Giọng đọc</legend>
+      <div class="seg" data-group="gender">
+        <button type="button" data-value="female" aria-pressed="true">Nữ</button>
+        <button type="button" data-value="male" aria-pressed="false">Nam</button>
+      </div>
+    </fieldset>
+    <label class="rate">Tốc độ: <span id="rateLabel">0%</span>
+      <input id="rate" type="range" min="-50" max="50" step="10" value="0">
+    </label>
+  </div>
+
+  <div class="opts" id="opts">
+    <label><input type="checkbox" id="normalize" checked> Chuẩn hoá văn bản tiếng Việt (số, ngày, viết tắt…)</label>
+    <button type="button" class="ghost" id="preview">Xem văn bản sau chuẩn hoá</button>
+  </div>
+  <div class="norm" id="norm" hidden></div>
+
+  <button class="go" id="go">Sinh giọng đọc</button>
+  <p class="error" id="error" hidden></p>
+
+  <div class="result" id="result" hidden>
+    <audio id="player" controls></audio>
+    <a id="download" download>Tải file MP3</a>
+    <div class="stats" id="stats"></div>
+  </div>
+</main>
+<script>
+  const state = { language: "vi", gender: "female" };
+  document.querySelectorAll(".seg").forEach(seg => {
+    seg.addEventListener("click", e => {
+      const btn = e.target.closest("button"); if (!btn) return;
+      seg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b === btn));
+      state[seg.dataset.group] = btn.dataset.value;
+    });
+  });
+  const text = document.getElementById("text"), count = document.getElementById("count");
+  text.addEventListener("input", () => count.textContent = text.value.length);
+  const rate = document.getElementById("rate");
+  rate.addEventListener("input", () => document.getElementById("rateLabel").textContent = (rate.value > 0 ? "+" : "") + rate.value + "%");
+
+  const NAMES = {DATE:"Ngày tháng",TIME:"Giờ",PERCENT:"Phần trăm",DECIMAL:"Số thập phân",NUMBER:"Số",
+    MEASURE:"Đơn vị đo",CURRENCY:"Tiền tệ",PHONE:"Số điện thoại",RANGE:"Khoảng số",SCORE:"Tỉ số",
+    ROMAN:"Số La Mã",ORDINAL:"Số thứ tự",FRACTION:"Phân số",ABBR:"Viết tắt",ABBR_AMBIG:"Viết tắt nhập nhằng"};
+  const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const normBox = document.getElementById("norm"), normChk = document.getElementById("normalize");
+  const syncOpts = () => { document.getElementById("opts").hidden = state.language !== "vi"; if (state.language !== "vi") normBox.hidden = true; };
+  document.querySelectorAll('[data-group="language"] button').forEach(b => b.addEventListener("click", syncOpts));
+  document.getElementById("preview").addEventListener("click", async () => {
+    if (!text.value.trim()) return;
+    const res = await fetch("/api/normalize", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({text: text.value})});
+    const d = await res.json();
+    const rows = d.tokens.map(t => `<tr><td><span class="tag">${esc(NAMES[t.loai]||t.loai)}</span></td><td>${esc(t.goc)}</td><td>${esc(t.doc)}</td></tr>`).join("");
+    normBox.innerHTML = `<p><b>Văn bản sẽ được đọc:</b> ${esc(d.text)}</p>` +
+      (rows ? `<table><tr><th>Loại token</th><th>Gốc</th><th>Cách đọc</th></tr>${rows}</table>` : "<p>Không có token nào cần chuẩn hoá.</p>");
+    normBox.hidden = false;
+  });
+
+  const go = document.getElementById("go"), err = document.getElementById("error");
+  let lastUrl = null;
+  go.addEventListener("click", async () => {
+    err.hidden = true;
+    if (!text.value.trim()) { err.textContent = "Hãy nhập văn bản trước khi sinh giọng đọc."; err.hidden = false; return; }
+    go.disabled = true; go.textContent = "Đang sinh giọng đọc…";
+    try {
+      const res = await fetch("/api/tts", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text: text.value, ...state, rate: +rate.value, normalize: normChk.checked })
+      });
+      if (!res.ok) { const d = await res.json().catch(() => ({})); throw new Error(d.detail || "Sinh giọng đọc thất bại."); }
+      const blob = await res.blob();
+      if (lastUrl) URL.revokeObjectURL(lastUrl);
+      lastUrl = URL.createObjectURL(blob);
+      document.getElementById("player").src = lastUrl;
+      const a = document.getElementById("download");
+      a.href = lastUrl; a.download = `giong-doc-${state.language}-${state.gender}.mp3`;
+      const h = k => res.headers.get(k);
+      document.getElementById("stats").textContent = h("X-RTF") ?
+        `Thời gian xử lý ${(+h("X-Processing-Seconds")).toFixed(1)} giây · Âm thanh ${(+h("X-Audio-Seconds")).toFixed(1)} giây · RTF ${(+h("X-RTF")).toFixed(2)}` : "";
+      document.getElementById("result").hidden = false;
+    } catch (e) { err.textContent = e.message; err.hidden = false; }
+    finally { go.disabled = false; go.textContent = "Sinh giọng đọc"; }
+  });
+</script>
+</body>
+</html>

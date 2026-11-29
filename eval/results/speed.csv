@@ -1,0 +1,8 @@
+﻿ngon_ngu,so_ky_tu,so_lan,xu_ly_tb_giay,xu_ly_do_lech_chuan,am_thanh_tb_giay,rtf,thiet_bi,num_step
+vi,45,3,21.87,0.4,2.82,7.76,"CPU, torch.float32",mặc định
+vi,97,3,39.37,0.53,5.92,6.65,"CPU, torch.float32",mặc định
+vi,196,3,83.45,1.1,11.56,7.22,"CPU, torch.float32",mặc định
+vi,397,3,164.18,2.59,23.63,6.95,"CPU, torch.float32",mặc định
+vi,797,3,386.97,4.81,47.61,8.13,"CPU, torch.float32",mặc định
+en,202,3,98.17,0.53,12.65,7.76,"CPU, torch.float32",mặc định
+zh,47,3,71.09,0.46,9.64,7.37,"CPU, torch.float32",mặc định

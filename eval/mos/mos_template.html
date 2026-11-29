@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phiếu chấm điểm giọng nói (MOS)</title>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; max-width: 760px; margin: 24px auto; padding: 0 16px; color: #1d2430; background: #f6f7f9; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  .box { background: #fff; border: 1px solid #dde1e7; border-radius: 10px; padding: 16px 18px; margin: 14px 0; }
+  .scale td { padding: 2px 10px 2px 0; font-size: 14px; }
+  input[type=text] { padding: 8px; font-size: 15px; width: 260px; }
+  button { padding: 9px 16px; font-size: 15px; border-radius: 8px; border: 1px solid #1e5aa8; background: #1e5aa8; color: #fff; cursor: pointer; }
+  button.ghost { background: #fff; color: #1e5aa8; }
+  button:disabled { opacity: .45; cursor: default; }
+  .item { display: none; }
+  .item.on { display: block; }
+  .sent { font-size: 17px; line-height: 1.5; margin: 10px 0 14px; }
+  .scores label { display: inline-block; margin: 4px 6px 4px 0; padding: 8px 12px; border: 1px solid #c8ced8; border-radius: 8px; cursor: pointer; background: #fff; }
+  .scores input { margin-right: 6px; }
+  .bar { height: 6px; background: #e3e7ee; border-radius: 3px; overflow: hidden; margin: 8px 0 4px; }
+  .bar div { height: 100%; background: #1e5aa8; width: 0; }
+  .muted { color: #5b6574; font-size: 14px; }
+  audio { width: 100%; }
+</style>
+</head>
+<body>
+<h1>Phiếu chấm điểm độ tự nhiên của giọng nói</h1>
+<p class="muted">Nhóm 11 – Môn Xử lý ngôn ngữ tự nhiên. Các mẫu được mã hoá, bạn không biết mẫu nào do hệ thống nào tạo ra.</p>
+
+<div class="box" id="start">
+  <p>Đeo tai nghe, ngồi ở nơi yên tĩnh. Với mỗi mẫu: nghe <b>ít nhất một lần hết câu</b>, rồi chấm <b>độ tự nhiên</b> (giống người thật đọc, đọc đúng, dễ nghe) theo thang:</p>
+  <table class="scale">
+    <tr><td><b>5</b></td><td>Rất tự nhiên, như người thật</td></tr>
+    <tr><td><b>4</b></td><td>Tự nhiên, có vài chỗ hơi lạ</td></tr>
+    <tr><td><b>3</b></td><td>Tạm được, nghe rõ là máy</td></tr>
+    <tr><td><b>2</b></td><td>Kém, khó nghe hoặc đọc sai một số từ</td></tr>
+    <tr><td><b>1</b></td><td>Rất kém, không hiểu được</td></tr>
+  </table>
+  <p>Họ tên hoặc mã người chấm: <input type="text" id="rater" placeholder="vd: Nguyen Van A"></p>
+  <button id="go">Bắt đầu</button>
+</div>
+
+<div class="box" id="work" style="display:none">
+  <div class="muted" id="prog"></div>
+  <div class="bar"><div id="barfill"></div></div>
+  <div id="items"></div>
+  <p>
+    <button class="ghost" id="prev">← Mẫu trước</button>
+    <button id="next" disabled>Mẫu tiếp →</button>
+  </p>
+</div>
+
+<div class="box" id="done" style="display:none">
+  <p><b>Cảm ơn bạn!</b> Bấm nút dưới để tải file kết quả, rồi gửi file đó lại cho nhóm.</p>
+  <button id="dl">Tải kết quả (CSV)</button>
+  <p class="muted" id="dlname"></p>
+</div>
+
+<script>
+const SAMPLES = /*__SAMPLES__*/[];
+let order = [], idx = 0, scores = {}, rater = "";
+
+function seededShuffle(arr, seedStr) {
+  let h = 2166136261;
+  for (const c of seedStr) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); }
+  const rnd = () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h >>> 0) % 1e6) / 1e6; };
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+
+function build() {
+  const wrap = document.getElementById("items");
+  order.forEach((s, k) => {
+    const d = document.createElement("div");
+    d.className = "item";
+    d.id = "it" + k;
+    d.innerHTML = `<div class="sent">“${s.cau.replace(/</g, "&lt;")}”</div>
+      <audio controls preload="none" src="data:${s.mime};base64,${s.b64}"></audio>
+      <div class="scores">${[5,4,3,2,1].map(v =>
+        `<label><input type="radio" name="r${k}" value="${v}">${v}</label>`).join("")}</div>`;
+    d.querySelectorAll("input").forEach(inp => inp.addEventListener("change", () => {
+      scores[s.ma] = +inp.value; document.getElementById("next").disabled = false;
+    }));
+    wrap.appendChild(d);
+  });
+}
+
+function show() {
+  document.querySelectorAll(".item").forEach(e => e.classList.remove("on"));
+  document.querySelectorAll("audio").forEach(a => a.pause());
+  document.getElementById("it" + idx).classList.add("on");
+  document.getElementById("prog").textContent = `Mẫu ${idx + 1} / ${order.length}`;
+  document.getElementById("barfill").style.width = (100 * idx / order.length) + "%";
+  document.getElementById("prev").disabled = idx === 0;
+  document.getElementById("next").disabled = !(order[idx].ma in scores);
+  document.getElementById("next").textContent = idx === order.length - 1 ? "Hoàn thành ✓" : "Mẫu tiếp →";
+}
+
+document.getElementById("go").onclick = () => {
+  rater = document.getElementById("rater").value.trim();
+  if (!rater) { document.getElementById("rater").focus(); return; }
+  order = seededShuffle(SAMPLES, rater);
+  build();
+  document.getElementById("start").style.display = "none";
+  document.getElementById("work").style.display = "block";
+  show();
+};
+document.getElementById("prev").onclick = () => { if (idx > 0) { idx--; show(); } };
+document.getElementById("next").onclick = () => {
+  if (idx < order.length - 1) { idx++; show(); }
+  else { document.getElementById("work").style.display = "none"; document.getElementById("done").style.display = "block"; }
+};
+document.getElementById("dl").onclick = () => {
+  const lines = ["nguoi_cham,ma,diem,thu_tu"];
+  order.forEach((s, k) => lines.push(`"${rater.replace(/"/g, "'")}",${s.ma},${scores[s.ma] ?? ""},${k + 1}`));
+  const blob = new Blob(["﻿" + lines.join("\n")], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a");
+  const safe = rater.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").replace(/[^A-Za-z0-9]+/g, "_");
+  a.download = `mos_${safe}.csv`;
+  a.href = URL.createObjectURL(blob);
+  a.click();
+  document.getElementById("dlname").textContent = "Đã tải: " + a.download;
+};
+</script>
+</body>
+</html>

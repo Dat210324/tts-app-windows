@@ -1,0 +1,14 @@
+.venv/
+.venv-vieneu/
+__pycache__/
+*.pyc
+voices/*.pt
+logs/
+eval/audio/
+eval/mos/key.csv
+eval/mos/mos_cham_diem.html
+eval/mos/ratings/*.csv
+*.mp3
+eval/results/mos_detail.csv
+.venv-vieneu/
+refs/*.wav

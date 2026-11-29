@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+lameenc
+soundfile
+numpy
+omnivoice

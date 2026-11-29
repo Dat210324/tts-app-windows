@@ -1,0 +1,218 @@
+id	loai	dau_vao	dap_an
+001	so	Lớp có 35 học sinh.	Lớp có ba mươi lăm học sinh.
+002	so	Năm 2026 là năm thứ hai của kế hoạch.	Năm hai nghìn không trăm hai mươi sáu là năm thứ hai của kế hoạch.
+003	so	Dân số xã là 12.450 người.	Dân số xã là mười hai nghìn bốn trăm năm mươi người.
+004	so	Cây cầu dài 105 mét.	Cây cầu dài một trăm lẻ năm mét.
+005	so	Đội có 21 cầu thủ.	Đội có hai mươi mốt cầu thủ.
+006	so	Có 44 phòng học.	Có bốn mươi tư phòng học.
+007	so	Tổng cộng 1.000.000 lượt truy cập.	Tổng cộng một triệu lượt truy cập.
+008	so	Khoản vay 2.500.000.000 đồng.	Khoản vay hai tỷ năm trăm triệu đồng.
+009	so	Trận đấu thu hút 50.015 khán giả.	Trận đấu thu hút năm mươi nghìn không trăm mười lăm khán giả.
+010	so	Mã lớp là 007.	Mã lớp là không không bảy.
+011	so	Có 10 người và 11 xe.	Có mười người và mười một xe.
+012	so	Toà nhà cao 101 tầng.	Toà nhà cao một trăm lẻ một tầng.
+013	so	Ngân sách 1.005.000 đồng.	Ngân sách một triệu không trăm lẻ năm nghìn đồng.
+014	so	Khu phố có 4 nghìn hộ.	Khu phố có bốn nghìn hộ.
+015	so	Sách gồm 315 trang.	Sách gồm ba trăm mười lăm trang.
+016	so	Nhiệt độ xuống -5 độ.	Nhiệt độ xuống âm năm độ.
+017	so	Có 1.234.567 người.	Có một triệu hai trăm ba mươi tư nghìn năm trăm sáu mươi bảy người.
+018	ngay_thang	Hội nghị diễn ra ngày 15/11/2026.	Hội nghị diễn ra ngày mười lăm tháng mười một năm hai nghìn không trăm hai mươi sáu.
+019	ngay_thang	Sinh ngày 01/01/2005.	Sinh ngày một tháng một năm hai nghìn không trăm lẻ năm.
+020	ngay_thang	Hạn chót là 30/4.	Hạn chót là ngày ba mươi tháng tư.
+021	ngay_thang	Ngày 2/9 là Quốc khánh.	Ngày hai tháng chín là Quốc khánh.
+022	ngay_thang	Khai giảng 5/9/2026.	Khai giảng ngày năm tháng chín năm hai nghìn không trăm hai mươi sáu.
+023	ngay_thang	Số liệu tháng 3/2026.	Số liệu tháng ba năm hai nghìn không trăm hai mươi sáu.
+024	ngay_thang	Dự án bắt đầu từ 12/2025.	Dự án bắt đầu từ tháng mười hai năm hai nghìn không trăm hai mươi lăm.
+025	ngay_thang	Lễ tốt nghiệp ngày 20-12-2026.	Lễ tốt nghiệp ngày hai mươi tháng mười hai năm hai nghìn không trăm hai mươi sáu.
+026	ngay_thang	Kỳ thi vào 25.6.2026.	Kỳ thi vào ngày hai mươi lăm tháng sáu năm hai nghìn không trăm hai mươi sáu.
+027	ngay_thang	Từ 1/6 đến 31/8 nghỉ hè.	Từ ngày một tháng sáu đến ngày ba mươi mốt tháng tám nghỉ hè.
+028	ngay_thang	Cuộc họp dời sang 14/2.	Cuộc họp dời sang ngày mười bốn tháng hai.
+029	ngay_thang	Hôm nay là 4/4/2024.	Hôm nay là ngày bốn tháng tư năm hai nghìn không trăm hai mươi tư.
+030	ngay_thang	Thông báo ngày 10/10.	Thông báo ngày mười tháng mười.
+031	ngay_thang	Tháng 4/2025 có nhiều sự kiện.	Tháng tư năm hai nghìn không trăm hai mươi lăm có nhiều sự kiện.
+032	ngay_thang	Phát hành ngày 31/12/1999.	Phát hành ngày ba mươi mốt tháng mười hai năm một nghìn chín trăm chín mươi chín.
+033	ngay_thang	Nộp bài trước 15/1.	Nộp bài trước ngày mười lăm tháng một.
+034	gio	Họp lúc 8:30 sáng.	Họp lúc tám giờ ba mươi phút sáng.
+035	gio	Tàu chạy lúc 14:05.	Tàu chạy lúc mười bốn giờ năm phút.
+036	gio	Hẹn gặp 7h15 tối.	Hẹn gặp bảy giờ mười lăm phút tối.
+037	gio	Cửa hàng mở từ 9h00.	Cửa hàng mở từ chín giờ.
+038	gio	Bắt đầu 20:00.	Bắt đầu hai mươi giờ.
+039	gio	Xuất phát lúc 6h.	Xuất phát lúc sáu giờ.
+040	gio	Kết thúc 23:59.	Kết thúc hai mươi ba giờ năm mươi chín phút.
+041	gio	Kỷ lục 2:03:45.	Kỷ lục hai giờ ba phút bốn mươi lăm giây.
+042	gio	Phát sóng lúc 19g30.	Phát sóng lúc mười chín giờ ba mươi phút.
+043	gio	Nghỉ trưa từ 11:30 đến 13:30.	Nghỉ trưa từ mười một giờ ba mươi phút đến mười ba giờ ba mươi phút.
+044	gio	Báo thức đặt 5:45.	Báo thức đặt năm giờ bốn mươi lăm phút.
+045	gio	Lớp học kéo dài 45p.	Lớp học kéo dài bốn mươi lăm phút.
+046	gio	Chuyến bay cất cánh lúc 0:15.	Chuyến bay cất cánh lúc không giờ mười lăm phút.
+047	gio	Ca làm việc từ 22h đến 6h.	Ca làm việc từ hai mươi hai giờ đến sáu giờ.
+048	phan_tram	Tăng 5% so với năm trước.	Tăng năm phần trăm so với năm trước.
+049	phan_tram	Lãi suất 6,5%.	Lãi suất sáu phẩy năm phần trăm.
+050	phan_tram	Tỷ lệ đỗ đạt 98%.	Tỷ lệ đỗ đạt chín mươi tám phần trăm.
+051	phan_tram	Giảm 0,25% mỗi tháng.	Giảm không phẩy hai mươi lăm phần trăm mỗi tháng.
+052	phan_tram	Khoảng 100% học sinh tham gia.	Khoảng một trăm phần trăm học sinh tham gia.
+053	phan_tram	Chiếm 12.5% thị phần.	Chiếm mười hai phẩy năm phần trăm thị phần.
+054	phan_tram	Giảm giá 50 % toàn bộ.	Giảm giá năm mươi phần trăm toàn bộ.
+055	phan_tram	Lạm phát 3,75% năm nay.	Lạm phát ba phẩy bảy mươi lăm phần trăm năm nay.
+056	phan_tram	Tăng trưởng 7% và lạm phát 4%.	Tăng trưởng bảy phần trăm và lạm phát bốn phần trăm.
+057	phan_tram	Độ ẩm 85%.	Độ ẩm tám mươi lăm phần trăm.
+058	phan_tram	Chỉ 1% người dùng gặp lỗi.	Chỉ một phần trăm người dùng gặp lỗi.
+059	phan_tram	Pin còn 15%.	Pin còn mười lăm phần trăm.
+060	phan_tram	Tỷ lệ thất nghiệp 2,1%.	Tỷ lệ thất nghiệp hai phẩy một phần trăm.
+061	phan_tram	Giảm từ 30% xuống 25%.	Giảm từ ba mươi phần trăm xuống hai mươi lăm phần trăm.
+062	thap_phan	Chiều cao 1,75 mét.	Chiều cao một phẩy bảy mươi lăm mét.
+063	thap_phan	Số pi xấp xỉ 3,14.	Số pi xấp xỉ ba phẩy mười bốn.
+064	thap_phan	Điểm trung bình 8,5.	Điểm trung bình tám phẩy năm.
+065	thap_phan	Tỉ lệ 0,05 là rất nhỏ.	Tỉ lệ không phẩy không năm là rất nhỏ.
+066	thap_phan	Phiên bản 3.5 đã ra mắt.	Phiên bản ba phẩy năm đã ra mắt.
+067	thap_phan	Hệ số 2,25 được áp dụng.	Hệ số hai phẩy hai mươi lăm được áp dụng.
+068	thap_phan	Giá trị 1.250,5 triệu.	Giá trị một nghìn hai trăm năm mươi phẩy năm triệu.
+069	thap_phan	Điểm tích lũy đạt 3,6.	Điểm tích lũy đạt ba phẩy sáu.
+070	thap_phan	Chỉ số đạt 0,9.	Chỉ số đạt không phẩy chín.
+071	thap_phan	Độ dày 0,125 milimét.	Độ dày không phẩy một trăm hai mươi lăm milimét.
+072	thap_phan	Đường kính 12,7 centimet.	Đường kính mười hai phẩy bảy centimet.
+073	thap_phan	Tốc độ tăng 1,08 lần.	Tốc độ tăng một phẩy không tám lần.
+074	thap_phan	Điểm thi 9,75.	Điểm thi chín phẩy bảy mươi lăm.
+075	thap_phan	Tỷ giá 25,4 nghìn.	Tỷ giá hai mươi lăm phẩy bốn nghìn.
+076	don_vi	Quãng đường 5km.	Quãng đường năm ki lô mét.
+077	don_vi	Tốc độ 60km/h.	Tốc độ sáu mươi ki lô mét trên giờ.
+078	don_vi	Nặng 2kg.	Nặng hai ki lô gam.
+079	don_vi	Nhiệt độ 35°C.	Nhiệt độ ba mươi lăm độ C.
+080	don_vi	Mua 500g thịt.	Mua năm trăm gam thịt.
+081	don_vi	Uống 250ml sữa.	Uống hai trăm năm mươi mi li lít sữa.
+082	don_vi	Căn hộ rộng 75m2.	Căn hộ rộng bảy mươi lăm mét vuông.
+083	don_vi	Diện tích 12 ha.	Diện tích mười hai héc ta.
+084	don_vi	Dài 30cm.	Dài ba mươi xen ti mét.
+085	don_vi	Mưa 25 mm.	Mưa hai mươi lăm mi li mét.
+086	don_vi	Công suất 1,5kW.	Công suất một phẩy năm ki lô oát.
+087	don_vi	Bộ nhớ 128GB.	Bộ nhớ một trăm hai mươi tám gi ga bai.
+088	don_vi	Bể chứa 3 m3 nước.	Bể chứa ba mét khối nước.
+089	don_vi	Điện áp 220V.	Điện áp hai trăm hai mươi vôn.
+090	don_vi	Chạy 10 km mỗi ngày.	Chạy mười ki lô mét mỗi ngày.
+091	don_vi	Tiêu thụ 150kWh mỗi tháng.	Tiêu thụ một trăm năm mươi ki lô oát giờ mỗi tháng.
+092	tien_te	Vé xe buýt 7.000đ.	Vé xe buýt bảy nghìn đồng.
+093	tien_te	Giá 150.000 VNĐ.	Giá một trăm năm mươi nghìn Việt Nam đồng.
+094	tien_te	Học phí 500k mỗi tháng.	Học phí năm trăm nghìn mỗi tháng.
+095	tien_te	Lương 15tr.	Lương mười lăm triệu.
+096	tien_te	Giá 20 USD.	Giá hai mươi đô la Mỹ.
+097	tien_te	Chiếc áo giá $25.	Chiếc áo giá hai mươi lăm đô la Mỹ.
+098	tien_te	Vé máy bay 120€.	Vé máy bay một trăm hai mươi ơ rô.
+099	tien_te	Tiền điện 1,2tr.	Tiền điện một phẩy hai triệu.
+100	tien_te	Phí dịch vụ 35.000 đồng.	Phí dịch vụ ba mươi lăm nghìn đồng.
+101	tien_te	Đơn hàng 2.350.000đ.	Đơn hàng hai triệu ba trăm năm mươi nghìn đồng.
+102	tien_te	Mua cà phê 30k.	Mua cà phê ba mươi nghìn.
+103	tien_te	Doanh thu 5 tỷ đồng.	Doanh thu năm tỷ đồng.
+104	tien_te	Giá vàng 85,5 triệu đồng.	Giá vàng tám mươi lăm phẩy năm triệu đồng.
+105	tien_te	Đổi 100 USD được 2.500.000 VND.	Đổi một trăm đô la Mỹ được hai triệu năm trăm nghìn Việt Nam đồng.
+106	tien_te	Khoảng 0,3 USD.	Khoảng không phẩy ba đô la Mỹ.
+107	tien_te	Giảm 200K cho đơn đầu tiên.	Giảm hai trăm nghìn cho đơn đầu tiên.
+108	so_dien_thoai	Gọi 0912345678 để đặt hàng.	Gọi không chín một hai ba bốn năm sáu bảy tám để đặt hàng.
+109	so_dien_thoai	Hotline 1900 6789.	Hotline một chín không không sáu bảy tám chín.
+110	so_dien_thoai	Liên hệ 0987.654.321.	Liên hệ không chín tám bảy sáu năm bốn ba hai một.
+111	so_dien_thoai	SĐT: 0903 123 456.	Số điện thoại: không chín không ba một hai ba bốn năm sáu.
+112	so_dien_thoai	Số của tôi là +84 912 345 678.	Số của tôi là cộng tám tư chín một hai ba bốn năm sáu bảy tám.
+113	so_dien_thoai	Gọi ngay 0283 8123 456.	Gọi ngay không hai tám ba tám một hai ba bốn năm sáu.
+114	so_dien_thoai	Nhắn tin tới 0369.888.999.	Nhắn tin tới không ba sáu chín tám tám tám chín chín chín.
+115	so_dien_thoai	Số zalo 0779123123.	Số zalo không bảy bảy chín một hai ba một hai ba.
+116	so_dien_thoai	Số máy bàn 02438265555.	Số máy bàn không hai bốn ba tám hai sáu năm năm năm năm.
+117	so_dien_thoai	Liên hệ ĐT: 0912 111 222.	Liên hệ điện thoại: không chín một hai một một một hai hai hai.
+118	so_dien_thoai	Mã xác nhận là 482913.	Mã xác nhận là bốn tám hai chín một ba.
+119	so_dien_thoai	Gọi 113 khi cần.	Gọi một một ba khi cần.
+120	khoang_so	Mỗi lớp 30-35 học sinh.	Mỗi lớp ba mươi đến ba mươi lăm học sinh.
+121	khoang_so	Giai đoạn 2021-2025.	Giai đoạn hai nghìn không trăm hai mươi mốt đến hai nghìn không trăm hai mươi lăm.
+122	khoang_so	Nhiệt độ 25-30°C.	Nhiệt độ hai mươi lăm đến ba mươi độ C.
+123	khoang_so	Đi bộ 5–10 km.	Đi bộ năm đến mười ki lô mét.
+124	khoang_so	Tăng 10-15%.	Tăng mười đến mười lăm phần trăm.
+125	khoang_so	Việt Nam thắng với tỉ số 2-1.	Việt Nam thắng với tỉ số hai một.
+126	khoang_so	Trận đấu hòa 1-1.	Trận đấu hòa một một.
+127	khoang_so	Cần 3-4 người.	Cần ba đến bốn người.
+128	khoang_so	Lương 8-10 triệu.	Lương tám đến mười triệu.
+129	khoang_so	Trang 15-20.	Trang mười lăm đến hai mươi.
+130	khoang_so	Độ tuổi 18-25.	Độ tuổi mười tám đến hai mươi lăm.
+131	khoang_so	Thua 0-3 trên sân nhà.	Thua không ba trên sân nhà.
+132	khoang_so	Giá 100-150k.	Giá một trăm đến một trăm năm mươi nghìn.
+133	khoang_so	Khoảng 1,5-2 giờ.	Khoảng một phẩy năm đến hai giờ.
+134	la_ma_thu_tu	Thế kỷ XXI là thế kỷ số.	Thế kỷ hai mươi mốt là thế kỷ số.
+135	la_ma_thu_tu	Đại hội XIII của Đảng.	Đại hội mười ba của Đảng.
+136	la_ma_thu_tu	Chương IV nói về kết quả.	Chương bốn nói về kết quả.
+137	la_ma_thu_tu	Doanh thu quý III tăng.	Doanh thu quý ba tăng.
+138	la_ma_thu_tu	Phần II gồm ba bài.	Phần hai gồm ba bài.
+139	la_ma_thu_tu	Đây là lần thứ 3 tham gia.	Đây là lần thứ ba tham gia.
+140	la_ma_thu_tu	Đội xếp thứ 1.	Đội xếp thứ nhất.
+141	la_ma_thu_tu	Thứ 4 tuần sau họp.	Thứ tư tuần sau họp.
+142	la_ma_thu_tu	Thứ 2 và thứ 6 có lớp.	Thứ hai và thứ sáu có lớp.
+143	la_ma_thu_tu	Anh ấy về thứ 14.	Anh ấy về thứ mười bốn.
+144	la_ma_thu_tu	Khóa XV đã khai giảng.	Khóa mười lăm đã khai giảng.
+145	la_ma_thu_tu	Thế kỷ XIX có nhiều biến động.	Thế kỷ mười chín có nhiều biến động.
+146	la_ma_thu_tu	Chiến tranh thế giới thứ II.	Chiến tranh thế giới thứ hai.
+147	la_ma_thu_tu	Hội nghị lần thứ IV.	Hội nghị lần thứ tư.
+148	phan_so	Chiếm 1/3 diện tích.	Chiếm một phần ba diện tích.
+149	phan_so	Khoảng 2/3 số người đồng ý.	Khoảng hai phần ba số người đồng ý.
+150	phan_so	Hơn 3/4 học sinh đạt.	Hơn ba phần bốn học sinh đạt.
+151	phan_so	Tỷ lệ 1/2 là hợp lý.	Tỷ lệ một phần hai là hợp lý.
+152	phan_so	Còn 1/5 thời gian.	Còn một phần năm thời gian.
+153	phan_so	Mất 3/10 sản lượng.	Mất ba phần mười sản lượng.
+154	phan_so	Được 5/7 phiếu.	Được năm phần bảy phiếu.
+155	phan_so	Gần 9/10 người dùng hài lòng.	Gần chín phần mười người dùng hài lòng.
+156	phan_so	Đạt 17/20 điểm.	Đạt mười bảy trên hai mươi điểm.
+157	phan_so	Giải được 8/10 bài.	Giải được tám trên mười bài.
+158	viet_tat	UBND tỉnh họp khẩn.	Ủy ban nhân dân tỉnh họp khẩn.
+159	viet_tat	Sinh viên ĐHQG tham gia.	Sinh viên Đại học Quốc gia tham gia.
+160	viet_tat	PGS.TS Lê Minh phát biểu.	Phó giáo sư, tiến sĩ Lê Minh phát biểu.
+161	viet_tat	Công ty TNHH Minh Phát tuyển dụng.	Công ty trách nhiệm hữu hạn Minh Phát tuyển dụng.
+162	viet_tat	Mang theo CCCD khi đi thi.	Mang theo căn cước công dân khi đi thi.
+163	viet_tat	Thẻ BHYT còn hạn.	Thẻ bảo hiểm y tế còn hạn.
+164	viet_tat	Học sinh THPT nghỉ học.	Học sinh trung học phổ thông nghỉ học.
+165	viet_tat	Trụ sở ở TP.HCM.	Trụ sở ở Thành phố Hồ Chí Minh.
+166	viet_tat	Bộ GD&ĐT ban hành quy chế.	Bộ Giáo dục và Đào tạo ban hành quy chế.
+167	viet_tat	Ngành CNTT rất phát triển.	Ngành công nghệ thông tin rất phát triển.
+168	viet_tat	Đóng BHXH đầy đủ.	Đóng bảo hiểm xã hội đầy đủ.
+169	viet_tat	Lực lượng CSGT làm nhiệm vụ.	Lực lượng cảnh sát giao thông làm nhiệm vụ.
+170	viet_tat	Sinh viên ở KTX trường.	Sinh viên ở ký túc xá trường.
+171	viet_tat	Kỷ niệm ngày thành lập ĐCSVN.	Kỷ niệm ngày thành lập Đảng Cộng sản Việt Nam.
+172	viet_tat	Nước CHXHCN Việt Nam.	Nước Cộng hòa xã hội chủ nghĩa Việt Nam.
+173	viet_tat	Mn ơi, mai ko đi đc.	Mọi người ơi, mai không đi được.
+174	viet_tat	Tớ cx thích ntn.	Tớ cũng thích như thế nào.
+175	viet_tat	Sách của NXB Trẻ.	Sách của nhà xuất bản Trẻ.
+176	viet_tat	Hỗ trợ DN nhỏ và vừa.	Hỗ trợ doanh nghiệp nhỏ và vừa.
+177	viet_tat	Hội nghị của LHQ.	Hội nghị của Liên Hợp Quốc.
+178	viet_tat	ThS. Trần An hướng dẫn.	Thạc sĩ Trần An hướng dẫn.
+179	viet_tat	Đi chợ, mua rau, thịt, v.v.	Đi chợ, mua rau, thịt, vân vân.
+180	viet_tat_nhap_nhang	Liên hệ ĐT 0912 111 222.	Liên hệ điện thoại không chín một hai một một một hai hai hai.
+181	viet_tat_nhap_nhang	ĐT Việt Nam vào chung kết.	Đội tuyển Việt Nam vào chung kết.
+182	viet_tat_nhap_nhang	Ban huấn luyện ĐT công bố danh sách cầu thủ.	Ban huấn luyện đội tuyển công bố danh sách cầu thủ.
+183	viet_tat_nhap_nhang	Chất lượng ĐT của trường được nâng cao.	Chất lượng đào tạo của trường được nâng cao.
+184	viet_tat_nhap_nhang	Số ĐT của bạn là gì?	Số điện thoại của bạn là gì?
+185	viet_tat_nhap_nhang	Thứ 7 và CN nghỉ làm.	Thứ bảy và chủ nhật nghỉ làm.
+186	viet_tat_nhap_nhang	Ứng dụng CN sinh học trong nông nghiệp.	Ứng dụng công nghệ sinh học trong nông nghiệp.
+187	viet_tat_nhap_nhang	Anh ấy có bằng CN kinh tế.	Anh ấy có bằng cử nhân kinh tế.
+188	viet_tat_nhap_nhang	HS lớp 12 ôn thi.	Học sinh lớp mười hai ôn thi.
+189	viet_tat_nhap_nhang	Nộp HS xét tuyển trước hạn.	Nộp hồ sơ xét tuyển trước hạn.
+190	viet_tat_nhap_nhang	Bài KT giữa kỳ môn Toán.	Bài kiểm tra giữa kỳ môn Toán.
+191	viet_tat_nhap_nhang	Trường ĐH KT Quốc dân.	Trường đại học kinh tế Quốc dân.
+192	viet_tat_nhap_nhang	Kỹ sư KT điện.	Kỹ sư kỹ thuật điện.
+193	viet_tat_nhap_nhang	Theo TT số 08 của Bộ.	Theo thông tư số không tám của Bộ.
+194	viet_tat_nhap_nhang	Đến TT y tế quận khám.	Đến trung tâm y tế quận khám.
+195	viet_tat_nhap_nhang	Ông Nguyễn Văn An, CT UBND tỉnh.	Ông Nguyễn Văn An, chủ tịch Ủy ban nhân dân tỉnh.
+196	viet_tat_nhap_nhang	CT cổ phần Hòa Phát tuyển dụng.	Công ty cổ phần Hòa Phát tuyển dụng.
+197	viet_tat_nhap_nhang	CT học bổng dành cho sinh viên.	Chương trình học bổng dành cho sinh viên.
+198	viet_tat_nhap_nhang	Tôi sống ở HN.	Tôi sống ở Hà Nội.
+199	viet_tat_nhap_nhang	Khai mạc HN trực tuyến.	Khai mạc hội nghị trực tuyến.
+200	viet_tat_nhap_nhang	BS khám cho bệnh nhân.	Bác sĩ khám cho bệnh nhân.
+201	viet_tat_nhap_nhang	Cần BS thêm tài liệu.	Cần bổ sung thêm tài liệu.
+202	viet_tat_nhap_nhang	Căn cứ QĐ số 15.	Căn cứ quyết định số mười lăm.
+203	viet_tat_nhap_nhang	QĐ nhân dân Việt Nam.	Quân đội nhân dân Việt Nam.
+204	viet_tat_nhap_nhang	Đảm bảo an toàn TP.	Đảm bảo an toàn thực phẩm.
+205	viet_tat_nhap_nhang	Ông Hùng, GD công ty.	Ông Hùng, giám đốc công ty.
+206	tong_hop	Sáng 15/11, UBND TP.HCM tổ chức hội thảo về CNTT.	Sáng ngày mười lăm tháng mười một, Ủy ban nhân dân Thành phố Hồ Chí Minh tổ chức hội thảo về công nghệ thông tin.
+207	tong_hop	PGS.TS Lê Minh cho biết SV được hỗ trợ 5tr.	Phó giáo sư, tiến sĩ Lê Minh cho biết sinh viên được hỗ trợ năm triệu.
+208	tong_hop	Từ 8h đến 17h30, giá giảm 20%.	Từ tám giờ đến mười bảy giờ ba mươi phút, giá giảm hai mươi phần trăm.
+209	tong_hop	Năm 2025, kinh tế tăng 7,1%.	Năm hai nghìn không trăm hai mươi lăm, kinh tế tăng bảy phẩy một phần trăm.
+210	tong_hop	Gọi 0912.345.678 trước 30/6 để nhận ưu đãi 50k.	Gọi không chín một hai ba bốn năm sáu bảy tám trước ngày ba mươi tháng sáu để nhận ưu đãi năm mươi nghìn.
+211	tong_hop	Nhiệt độ 15-20°C, độ ẩm 80%.	Nhiệt độ mười lăm đến hai mươi độ C, độ ẩm tám mươi phần trăm.
+212	tong_hop	Tàu khởi hành lúc 19:25 ngày 1/2.	Tàu khởi hành lúc mười chín giờ hai mươi lăm phút ngày một tháng hai.
+213	tong_hop	Căn hộ 75m2 giá 3,2 tỷ đồng.	Căn hộ bảy mươi lăm mét vuông giá ba phẩy hai tỷ đồng.
+214	tong_hop	Trường THCS có 1.200 HS.	Trường trung học cơ sở có một nghìn hai trăm học sinh.
+215	tong_hop	Bộ GD&ĐT công bố lịch thi THPTQG ngày 26/6/2026.	Bộ Giáo dục và Đào tạo công bố lịch thi trung học phổ thông quốc gia ngày hai mươi sáu tháng sáu năm hai nghìn không trăm hai mươi sáu.
+216	tong_hop	Chạy 10km trong 45p, tốc độ 13,3km/h.	Chạy mười ki lô mét trong bốn mươi lăm phút, tốc độ mười ba phẩy ba ki lô mét trên giờ.
+217	tong_hop	Thế kỷ XXI, VN có hơn 100 triệu dân.	Thế kỷ hai mươi mốt, Việt Nam có hơn một trăm triệu dân.

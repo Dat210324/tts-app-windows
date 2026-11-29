@@ -1,0 +1,35 @@
+[109] Số điện thoại
+  vào : Hotline 1900 6789.
+  đúng: Hotline một chín không không sáu bảy tám chín.
+  ra  : Hotline một nghìn chín trăm sáu nghìn bảy trăm tám mươi chín.
+
+[113] Số điện thoại
+  vào : Gọi ngay 0283 8123 456.
+  đúng: Gọi ngay không hai tám ba tám một hai ba bốn năm sáu.
+  ra  : Gọi ngay không hai tám ba tám nghìn một trăm hai mươi ba bốn trăm năm mươi sáu.
+
+[118] Số điện thoại
+  vào : Mã xác nhận là 482913.
+  đúng: Mã xác nhận là bốn tám hai chín một ba.
+  ra  : Mã xác nhận là bốn trăm tám mươi hai nghìn chín trăm mười ba.
+
+[119] Số điện thoại
+  vào : Gọi 113 khi cần.
+  đúng: Gọi một một ba khi cần.
+  ra  : Gọi một trăm mười ba khi cần.
+
+[156] Phân số
+  vào : Đạt 17/20 điểm.
+  đúng: Đạt mười bảy trên hai mươi điểm.
+  ra  : Đạt mười bảy phần hai mươi điểm.
+
+[157] Phân số
+  vào : Giải được 8/10 bài.
+  đúng: Giải được tám trên mười bài.
+  ra  : Giải được tám phần mười bài.
+
+[181] Viết tắt nhập nhằng
+  vào : ĐT Việt Nam vào chung kết.
+  đúng: Đội tuyển Việt Nam vào chung kết.
+  ra  : Điện thoại Việt Nam vào chung kết.
+
